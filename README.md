@@ -1,5 +1,7 @@
 # 🔍 Python Port Scanner
 
+[![tests](https://github.com/ShoabShakib007/port-scanner/actions/workflows/tests.yml/badge.svg)](https://github.com/ShoabShakib007/port-scanner/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.9%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 A fast, multithreaded TCP port scanner written in pure Python (no external libraries). It finds open ports on a host, labels common services, and can grab service banners. It's a simplified version of what tools like Nmap do in the reconnaissance phase of a penetration test.
 
 > ⚠️ **Legal notice:** Only scan systems you own or have explicit written permission to test. Unauthorised scanning may be illegal.
